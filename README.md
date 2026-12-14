@@ -42,21 +42,6 @@ I'm **Srinivas Reddy Annapureddy**, a software and web developer focused on buil
 
 ---
 
-### Memory Game
-
-<div align="center">
-
-| | | | |
-| :---: | :---: | :---: | :---: |
-| `◆` | `◇` | `○` | `●` |
-| `□` | `■` | `△` | `▲` |
-
-<sub>Match the pairs · <a href="https://srinivas1610.github.io">Play Memory Game →</a></sub>
-
-</div>
-
----
-
 ### Metrics
 
 <div align="center">
