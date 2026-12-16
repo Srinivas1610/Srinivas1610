@@ -32,13 +32,7 @@ I'm **Srinivas Reddy Annapureddy**, a software and web developer focused on buil
 
 ---
 
-### Selected Work
 
-| Project | Overview | Stack |
-| :--- | :--- | :--- |
-| [**PayUpBruh**](https://github.com/Srinivas1610/SOOOO-LET-USSSSS) | Expense splitter with exact integer-paise math, pairwise balances, QR sync, and PDF export ([Live](https://srinivas1610.github.io/SOOOO-LET-USSSSS/)) | `React` `Vite` `Tailwind` |
-| **Trip Split Checker** | Local browser ledger auditor with CSV/MD/PDF cross-checking and A4 PDF report generation | `React` `jsPDF` `pdf.js` |
-| **ML & Network Labs** | Applied machine learning, PCAP traffic analysis, and risk-modeling experiments | `Python` `Scikit-Learn` |
 
 ---
 
